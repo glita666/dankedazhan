@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>钢铁前线：HZY 战场</title>
+  <link rel="stylesheet" href="../static/css/style.css?v=20">
+</head>
+<body>
+  <div id="game-wrapper">
+    <div id="hud-top" class="hud">
+      <div class="hud-block">
+        <span class="label">SCORE</span>
+        <span id="score" class="value">0</span>
+      </div>
+      <div class="hud-block">
+        <span class="label">WAVE</span>
+        <span id="wave" class="value">1/5</span>
+      </div>
+      <div class="hud-block hp-block">
+        <span class="label">HULL INTEGRITY</span>
+        <div class="bar"><div id="hp-bar" class="fill"></div></div>
+        <span id="hp-text" class="value small">150/150</span>
+      </div>
+    </div>
+
+    <div id="boss-bar-wrapper" class="hidden">
+      <div class="boss-label">BOSS SYSTEM</div>
+      <div class="bar boss"><div id="boss-hp-bar" class="fill"></div></div>
+    </div>
+
+    <div id="canvas-container">
+      <canvas id="gameCanvas" width="960" height="640"></canvas>
+      <div id="overlay-pause" class="overlay hidden">
+        <h2>PAUSED</h2>
+        <p>Press <kbd>P</kbd> to resume</p>
+      </div>
+      <div id="overlay-gameover" class="overlay hidden">
+        <h2>MISSION FAILED</h2>
+        <p>Press <kbd>R</kbd> to restart</p>
+      </div>
+      <div id="overlay-victory" class="overlay hidden">
+        <h2>MISSION ACCOMPLISHED</h2>
+        <p>Press <kbd>R</kbd> to restart</p>
+      </div>
+      <div id="wave-banner" class="banner hidden"></div>
+    </div>
+
+    <div id="hud-bottom" class="hud">
+      <div class="skill-slot" data-type="mine"><span class="icon">M</span><span id="cnt-mine" class="count">0</span></div>
+      <div class="skill-slot" data-type="piercing"><span class="icon">P</span><span id="cnt-piercing" class="count">0</span></div>
+      <div class="skill-slot" data-type="rapid"><span class="icon">R</span><span id="cnt-rapid" class="count">0</span></div>
+      <div class="skill-slot" data-type="shield"><span class="icon">S</span><span id="cnt-shield" class="count">0</span></div>
+      <div class="hint">鼠标左键点击 = 移动 | 鼠标移动 = 瞄准 | 空格 = 射击 | K技能 P暂停 R重启</div>
+    </div>
+  </div>
+
+  <script src="../static/js/game.js?v=20"></script>
+</body>
+</html>
